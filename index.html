@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | แฟ้มสะสมผลงาน</title>
+    <!-- เรียกใช้ Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- เรียกใช้ Font Awesome สำหรับไอคอน -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- เรียกใช้ Google Fonts (Kanit) -->
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Kanit', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#2563eb', // สีน้ำเงินหลัก
+                        secondary: '#1e40af',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Kanit', sans-serif;
+            background-color: #f8fafc;
+        }
+        /* เอฟเฟกต์ตอนชี้เมาส์ที่รูป */
+        .image-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .image-hover:hover {
+            transform: scale(1.03);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased">
+
+    <!-- นาวิเกชันบาร์ (Navigation Bar) -->
+    <nav class="bg-white shadow-md fixed w-full z-50 top-0 left-0">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <a href="#" class="font-bold text-xl text-primary"><i class="fas fa-briefcase mr-2"></i>MyPortfolio</a>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#about" class="text-slate-600 hover:text-primary transition">แนะนำตัว</a>
+                    <a href="#projects" class="text-slate-600 hover:text-primary transition">ผลงาน</a>
+                    <a href="#certificates" class="text-slate-600 hover:text-primary transition">เกียรติบัตร</a>
+                    <a href="#contact" class="text-slate-600 hover:text-primary transition">ติดต่อ</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ส่วนหัว (Hero Section) & แนะนำตัว -->
+    <header id="about" class="pt-28 pb-16 bg-gradient-to-br from-blue-50 to-indigo-100">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <!-- รูปโปรไฟล์: เปลี่ยนลิงก์รูปภาพใน src -->
+            <div class="relative inline-block">
+                <img src="https://i.postimg.cc/dVXJrFDM/w280.jpg" 
+                     alt="" 
+                     class="w-40 h-40 md:w-48 md:h-48 rounded-full object-cover border-4 border-white shadow-xl mx-auto mb-6">
+                <!-- วงกลมตกแต่ง -->
+                <div class="absolute bottom-4 right-2 bg-green-500 w-6 h-6 rounded-full border-2 border-white"></div>
+            </div>
+            
+            <h1 class="text-3xl md:text-5xl font-bold text-slate-900 mb-2">สวัสดีครับ, ผมชื่อ สสส ศีลเสมอ </h1>
+            <p class="text-lg md:text-xl text-slate-600 mb-6">นักศึกษา / นักพัฒนา / ตำแหน่งที่คุณสนใจ</p>
+            
+            <!-- เกรดเฉลี่ย (GPA) -->
+            <div class="inline-block bg-yellow-400 text-slate-900 font-bold px-6 py-3 rounded-full shadow-md text-lg mb-8 transform hover:scale-105 transition">
+                <i class="fas fa-graduation-cap mr-2"></i> เกรดเฉลี่ยสะสม (GPAX): 3.98
+            </div>
+
+            <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm text-left max-w-3xl mx-auto leading-relaxed text-slate-600">
+                <h2 class="text-2xl font-bold text-slate-800 mb-4 border-b-2 border-primary pb-2 inline-block">เกี่ยวกับฉัน</h2>
+                <p class="mb-4">
+                    เขียนแนะนำตัวคุณที่นี่ เช่น คุณกำลังศึกษาอยู่ที่ไหน มีความสนใจในด้านใดเป็นพิเศษ และมีเป้าหมายในการทำงานอย่างไรบ้าง 
+                    ฉันเป็นคนที่มีความมุ่งมั่น ตั้งใจเรียนรู้สิ่งใหม่ๆ อยู่เสมอ และสามารถทำงานร่วมกับผู้อื่นได้ดี...
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4">
+                    <!-- ทักษะ (Skills) -->
+                    <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded">การออกแบบ</span>
+                    <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded">การเขียนโปรแกรม</span>
+                    <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded">การทำงานเป็นทีม</span>
+                    <span class="bg-blue-100 text-blue-800 text-sm font-medium px-3 py-1 rounded">ภาวะผู้นำ</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ส่วนผลงาน (Projects Section) -->
+    <section id="projects" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">ผลงานที่โดดเด่น (Projects)</h2>
+                <p class="text-slate-600">รวบรวมผลงานและโปรเจกต์ที่ผ่านมา</p>
+            </div>
+
+            <!-- Grid ผลงาน -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- ผลงานชิ้นที่ 1 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden image-hover border border-slate-100">
+                    <!-- ใส่รูปผลงาน -->
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-slate-800">ชื่อผลงาน / โครงงานที่ 1</h3>
+                        <p class="text-slate-600 text-sm mb-4">คำอธิบายสั้นๆ เกี่ยวกับผลงานชิ้นนี้ ว่าทำอะไร ใช้ทักษะอะไรบ้าง และได้ผลลัพธ์อย่างไร</p>
+                        <a href="#" class="text-primary font-medium hover:underline text-sm">อ่านเพิ่มเติม <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+                <!-- ผลงานชิ้นที่ 2 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden image-hover border border-slate-100">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-slate-800">ชื่อผลงาน / โครงงานที่ 2</h3>
+                        <p class="text-slate-600 text-sm mb-4">คำอธิบายสั้นๆ เกี่ยวกับผลงานชิ้นนี้ แสดงให้เห็นถึงศักยภาพและความสามารถของคุณ</p>
+                        <a href="#" class="text-primary font-medium hover:underline text-sm">อ่านเพิ่มเติม <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+                <!-- ผลงานชิ้นที่ 3 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden image-hover border border-slate-100">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-slate-800">ชื่อผลงาน / โครงงานที่ 3</h3>
+                        <p class="text-slate-600 text-sm mb-4">อธิบายผลงานการประกวด กิจกรรมที่เข้าร่วม หรือผลงานที่สร้างความภูมิใจ</p>
+                        <a href="#" class="text-primary font-medium hover:underline text-sm">อ่านเพิ่มเติม <i class="fas fa-arrow-right ml-1"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ส่วนเกียรติบัตร (Certificates Section) -->
+    <section id="certificates" class="py-16 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">เกียรติบัตร (Certificates)</h2>
+                <p class="text-slate-600">รางวัลและการรับรองที่ได้รับจากการเข้าร่วมกิจกรรมต่างๆ</p>
+            </div>
+
+            <!-- Grid เกียรติบัตร -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- เกียรติบัตรที่ 1 -->
+                <div class="bg-white p-3 rounded-xl shadow-sm hover:shadow-md transition border border-slate-200">
+                    <!-- ใส่รูปเกียรติบัตร -->
+                    <img src="https://images.unsplash.com/photo-1589330694653-afa59f46f36e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="" class="w-full h-40 object-cover rounded-lg mb-3">
+                    <h3 class="font-medium text-slate-800 text-center text-sm">รางวัลชนะเลิศการประกวด...</h3>
+                </div>
+
+                <!-- เกียรติบัตรที่ 2 -->
+                <div class="bg-white p-3 rounded-xl shadow-sm hover:shadow-md transition border border-slate-200">
+                    <img src="https://images.unsplash.com/photo-1589330694653-afa59f46f36e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="" class="w-full h-40 object-cover rounded-lg mb-3">
+                    <h3 class="font-medium text-slate-800 text-center text-sm">ผ่านการอบรมหลักสูตร...</h3>
+                </div>
+
+                <!-- เกียรติบัตรที่ 3 -->
+                <div class="bg-white p-3 rounded-xl shadow-sm hover:shadow-md transition border border-slate-200">
+                    <img src="https://images.unsplash.com/photo-1589330694653-afa59f46f36e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="" class="w-full h-40 object-cover rounded-lg mb-3">
+                    <h3 class="font-medium text-slate-800 text-center text-sm">ประกาศนียบัตรนักเรียนดีเด่น</h3>
+                </div>
+
+                <!-- เกียรติบัตรที่ 4 -->
+                <div class="bg-white p-3 rounded-xl shadow-sm hover:shadow-md transition border border-slate-200">
+                    <img src="https://images.unsplash.com/photo-1589330694653-afa59f46f36e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="" class="w-full h-40 object-cover rounded-lg mb-3">
+                    <h3 class="font-medium text-slate-800 text-center text-sm">เข้าร่วมกิจกรรมค่าย...</h3>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ส่วนติดต่อ (Contact & Footer) -->
+    <footer id="contact" class="bg-slate-900 text-white pt-16 pb-8">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-8">ช่องทางการติดต่อ</h2>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center gap-6 md:gap-12 mb-10">
+                <!-- เบอร์โทร -->
+                <div class="flex items-center space-x-4 bg-slate-800 py-3 px-6 rounded-lg w-full md:w-auto">
+                    <div class="bg-primary p-3 rounded-full">
+                        <i class="fas fa-phone-alt text-xl"></i>
+                    </div>
+                    <div class="text-left">
+                        <p class="text-slate-400 text-sm">เบอร์โทรศัพท์</p>
+                        <p class="font-semibold text-lg">08X-XXX-XXXX</p>
+                    </div>
+                </div>
+
+                <!-- อีเมล -->
+                <div class="flex items-center space-x-4 bg-slate-800 py-3 px-6 rounded-lg w-full md:w-auto">
+                    <div class="bg-primary p-3 rounded-full">
+                        <i class="fas fa-envelope text-xl"></i>
+                    </div>
+                    <div class="text-left">
+                        <p class="text-slate-400 text-sm">อีเมล</p>
+                        <p class="font-semibold text-lg">your.email@example.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- โซเชียลมีเดีย (ถ้ามี) -->
+            <div class="flex justify-center space-x-6 mb-12">
+                <a href="#" class="text-slate-400 hover:text-white transition transform hover:scale-110"><i class="fab fa-facebook text-3xl"></i></a>
+                <a href="#" class="text-slate-400 hover:text-white transition transform hover:scale-110"><i class="fab fa-line text-3xl"></i></a>
+                <a href="#" class="text-slate-400 hover:text-white transition transform hover:scale-110"><i class="fab fa-github text-3xl"></i></a>
+            </div>
+
+            <div class="border-t border-slate-700 pt-8 text-slate-500 text-sm">
+                <p>&copy; 2024 My Portfolio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
